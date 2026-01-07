@@ -1,5 +1,3 @@
-# Spider Text to SQL Finetuning
-Schema-aware text-to-SQL fine-tuning on the Spider benchmark using LLaMA, Unsloth, PEFT, and LoRA.
 
 # Spider Text-to-SQL Fine-Tuning (Unsloth + LoRA)
 
